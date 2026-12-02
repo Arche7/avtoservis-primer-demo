@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="640" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF4FF"/>
+      <stop offset="100%" stop-color="#DCE8FC"/>
+    </linearGradient>
+    <linearGradient id="lift" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0A66FF"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="24" fill="url(#bg1)"/>
+  <rect x="40" y="316" width="560" height="16" rx="8" fill="#CBD5E1"/>
+  <rect x="130" y="88" width="22" height="228" rx="6" fill="url(#lift)"/>
+  <rect x="488" y="88" width="22" height="228" rx="6" fill="url(#lift)"/>
+  <rect x="130" y="72" width="380" height="18" rx="6" fill="#1E293B"/>
+  <rect x="152" y="218" width="336" height="12" rx="6" fill="#0F172A"/>
+  <path d="M188 214C194 180 226 154 274 150H372C412 150 444 174 456 214H188Z" fill="#FFFFFF" stroke="#0F172A" stroke-width="4"/>
+  <path d="M238 156L266 130H358L392 156H238Z" fill="#DBEAFE" stroke="#0F172A" stroke-width="4"/>
+  <circle cx="236" cy="216" r="24" fill="#0F172A"/>
+  <circle cx="236" cy="216" r="11" fill="#E2E8F0"/>
+  <circle cx="404" cy="216" r="24" fill="#0F172A"/>
+  <circle cx="404" cy="216" r="11" fill="#E2E8F0"/>
+  <rect x="52" y="42" width="128" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.9"/>
+  <circle cx="72" cy="58" r="5" fill="#0F766E"/>
+  <text x="86" y="63" fill="#0F172A" font-family="sans-serif" font-size="13" font-weight="700">ПОСТ №1 · ТО</text>
+</svg>
