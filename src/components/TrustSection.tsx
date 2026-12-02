@@ -25,54 +25,54 @@ const BAYS = [
 
 export function TrustSection() {
   return (
-    <section id="trust" className="scroll-mt-24 px-4 py-8 sm:px-6 sm:py-12">
-      <div className="mx-auto max-w-7xl space-y-10">
+    <section id="trust" className="scroll-mt-24 bg-[#ECEEF0] px-4 py-12 sm:px-6 sm:py-16">
+      <div className="mx-auto max-w-7xl space-y-14">
         {/* Guarantee + Requisites */}
-        <div className="grid gap-4 md:grid-cols-2">
-          <div className="ceramic-card rounded-3xl p-5 sm:p-6">
-            <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-700">
-              <ShieldCheck className="h-6 w-6" aria-hidden="true" />
+        <div className="grid gap-5 md:grid-cols-2">
+          <div className="paper-card rounded-3xl p-6 sm:p-7">
+            <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#101215] text-white">
+              <ShieldCheck className="h-5 w-5 text-[#34D399]" aria-hidden="true" />
             </div>
-            <h2 className="mt-3 text-xl font-bold text-slate-900 sm:text-2xl">
-              Гарантия и честное согласование
+            <h2 className="font-display mt-4 text-3xl font-medium text-[#0F1114]">
+              Чтобы вы не переплачивали и не ждали
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-slate-600 sm:text-base">
-              {SITE_INFO.requisites.warranty}. Перед началом любых дополнительных работ мастер показывает состояние детали и называет точную сумму.
+            <p className="mt-2 text-sm leading-relaxed text-[#4B525C] sm:text-base">
+              {SITE_INFO.requisites.warranty}. Сначала осмотр и смета — без согласия мастера к работе не приступают.
             </p>
-            <ul className="mt-4 space-y-2 text-sm text-slate-700">
+            <ul className="mt-4 space-y-2 text-sm text-[#0F1114]">
               <li className="flex items-center gap-2">
-                <BadgeCheck className="h-4 w-4 shrink-0 text-[#0A66FF]" aria-hidden="true" />
+                <BadgeCheck className="h-4 w-4 shrink-0 text-[#D42A20]" aria-hidden="true" />
                 <span>Заказ-наряд с перечнем всех выполненных работ</span>
               </li>
               <li className="flex items-center gap-2">
-                <BadgeCheck className="h-4 w-4 shrink-0 text-[#0A66FF]" aria-hidden="true" />
+                <BadgeCheck className="h-4 w-4 shrink-0 text-[#D42A20]" aria-hidden="true" />
                 <span>Снятые детали складываем в багажник по желанию клиента</span>
               </li>
             </ul>
           </div>
 
-          <div className="ceramic-card rounded-3xl p-5 sm:p-6">
-            <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#EFF6FF] text-[#0A66FF]">
-              <FileCheck2 className="h-6 w-6" aria-hidden="true" />
+          <div className="paper-card rounded-3xl p-6 sm:p-7">
+            <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D42A20]/10 text-[#D42A20]">
+              <FileCheck2 className="h-5 w-5" aria-hidden="true" />
             </div>
-            <h2 className="mt-3 text-xl font-bold text-slate-900 sm:text-2xl">
+            <h2 className="font-display mt-4 text-3xl font-medium text-[#0F1114]">
               Открытые реквизиты (демо-заглушка)
             </h2>
-            <p className="mt-2 text-sm text-slate-600">
-              Размещение реквизитов на сайте повышает доверие клиентов и соответствует требованиям закона. В демо указаны тестовые данные:
+            <p className="mt-2 text-sm text-[#4B525C]">
+              Размещение реквизитов на сайте повышает доверие и соответствует требованиям закона. В демо указаны тестовые данные:
             </p>
-            <dl className="mt-4 grid gap-2 rounded-2xl bg-slate-50 p-4 text-sm">
+            <dl className="mt-4 grid gap-2 rounded-2xl bg-[#ECEEF0] p-4 text-sm">
               <div className="flex justify-between gap-2">
-                <dt className="text-slate-500">Организация</dt>
-                <dd className="text-right font-semibold text-slate-900">{SITE_INFO.requisites.legalName}</dd>
+                <dt className="text-[#4B525C]">Организация</dt>
+                <dd className="text-right font-semibold text-[#0F1114]">{SITE_INFO.requisites.legalName}</dd>
               </div>
               <div className="flex justify-between gap-2">
-                <dt className="text-slate-500">ИНН</dt>
-                <dd className="font-semibold text-slate-900 tabular-nums">{SITE_INFO.requisites.inn}</dd>
+                <dt className="text-[#4B525C]">ИНН</dt>
+                <dd className="font-semibold text-[#0F1114] tabular-nums">{SITE_INFO.requisites.inn}</dd>
               </div>
               <div className="flex justify-between gap-2">
-                <dt className="text-slate-500">ОГРН</dt>
-                <dd className="font-semibold text-slate-900 tabular-nums">{SITE_INFO.requisites.ogrn}</dd>
+                <dt className="text-[#4B525C]">ОГРН</dt>
+                <dd className="font-semibold text-[#0F1114] tabular-nums">{SITE_INFO.requisites.ogrn}</dd>
               </div>
             </dl>
           </div>
@@ -82,21 +82,21 @@ export function TrustSection() {
         <div>
           <div className="flex flex-wrap items-end justify-between gap-3">
             <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-[#0A66FF]">
-                Боксы и оснащение · Демо-иллюстрации
+              <p className="text-xs font-semibold uppercase tracking-widest text-[#D42A20]">
+                Посты, мастера, порядок в боксе · Демо-иллюстрации
               </p>
-              <h2 className="mt-1 text-2xl font-bold text-slate-900 sm:text-3xl">
+              <h2 className="font-display mt-1.5 text-3xl font-medium text-[#0F1114] sm:text-5xl">
                 Три рабочих поста для обслуживания без очередей
               </h2>
             </div>
-            <span className="rounded-full border border-slate-900/10 bg-white px-3 py-1 text-xs font-medium text-slate-600">
-              В рабочем проекте заменяется на реальные фото вашего бокса и мастеров
+            <span className="rounded-full border border-black/12 bg-white px-3.5 py-1 text-xs font-medium text-[#4B525C]">
+              В рабочем проекте заменяется на фото вашего сервиса
             </span>
           </div>
 
-          <div className="mt-5 grid gap-4 md:grid-cols-3">
+          <div className="mt-6 grid gap-4 md:grid-cols-3">
             {BAYS.map((bay) => (
-              <figure key={bay.title} className="ceramic-card overflow-hidden rounded-3xl">
+              <figure key={bay.title} className="paper-card overflow-hidden rounded-3xl">
                 <img
                   src={assetPath(bay.src)}
                   alt={bay.alt}
@@ -104,9 +104,9 @@ export function TrustSection() {
                   height={400}
                   className="aspect-[16/10] w-full object-cover"
                 />
-                <figcaption className="p-4">
-                  <p className="font-bold text-slate-900">{bay.title}</p>
-                  <p className="mt-1 text-xs leading-relaxed text-slate-600">{bay.caption}</p>
+                <figcaption className="p-5">
+                  <p className="font-bold text-[#0F1114]">{bay.title}</p>
+                  <p className="mt-1 text-xs leading-relaxed text-[#4B525C]">{bay.caption}</p>
                 </figcaption>
               </figure>
             ))}
@@ -115,37 +115,38 @@ export function TrustSection() {
 
         {/* Reviews with Sources */}
         <div>
-          <div className="flex flex-wrap items-end justify-between gap-3">
-            <div>
-              <p className="text-xs font-semibold uppercase tracking-wide text-[#0A66FF]">
-                Социальное доказательство
-              </p>
-              <h2 className="mt-1 text-2xl font-bold text-slate-900 sm:text-3xl">
-                Отзывы с указанием площадки (примеры для демо)
-              </h2>
-            </div>
+          <div>
+            <h2 className="font-display text-4xl font-medium text-[#0F1114] sm:text-5xl">
+              Отзывы с карт, а не с сайта
+            </h2>
+            <p className="mt-2 max-w-2xl text-sm text-[#4B525C] sm:text-base">
+              Подключим живые отзывы из Яндекс Карт и 2ГИС с оценкой, датой и ссылкой на источник. Ниже — примеры карточек для демо:
+            </p>
           </div>
 
-          <div className="mt-5 grid gap-4 md:grid-cols-3">
+          <div className="mt-6 grid gap-4 md:grid-cols-3">
             {REVIEWS.map((review) => (
-              <article key={review.id} className="ceramic-card flex flex-col justify-between rounded-3xl p-5">
+              <article key={review.id} className="paper-card flex flex-col justify-between rounded-3xl p-5 sm:p-6">
                 <div>
                   <div className="flex items-center justify-between gap-2">
-                    <span className="rounded-lg bg-[#EFF6FF] px-2.5 py-1 text-xs font-semibold text-[#0A66FF]">
-                      {review.source}
-                    </span>
-                    <div className="flex items-center gap-0.5 text-amber-500" aria-label={`Оценка ${review.rating} из 5`}>
+                    <div className="flex items-center gap-2">
+                      <span className="text-xs font-bold text-[#0F1114]">{review.source}</span>
+                      <span className="rounded-full bg-[#D42A20]/10 px-2.5 py-0.5 text-[11px] font-semibold text-[#D42A20]">
+                        образец
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-0.5 text-[#D42A20]" aria-label={`Оценка ${review.rating} из 5`}>
                       {Array.from({ length: review.rating }).map((_, idx) => (
-                        <Star key={idx} className="h-4 w-4 fill-current" aria-hidden="true" />
+                        <Star key={idx} className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
                       ))}
                     </div>
                   </div>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-700">«{review.text}»</p>
+                  <p className="mt-3.5 text-sm leading-relaxed text-[#0F1114]">«{review.text}»</p>
                 </div>
 
-                <div className="mt-4 border-t border-slate-900/8 pt-3 text-xs">
-                  <p className="font-bold text-slate-900">{review.author}</p>
-                  <p className="text-slate-500">
+                <div className="mt-4 border-t border-black/8 pt-3 text-xs">
+                  <p className="font-bold text-[#0F1114]">{review.author}</p>
+                  <p className="text-[#4B525C]">
                     {review.car} · {review.dateLabel}
                   </p>
                 </div>

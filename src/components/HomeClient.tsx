@@ -2,13 +2,15 @@
 
 import { useState } from "react";
 import { HeroSection } from "@/components/HeroSection";
-import { BookingWizard, type BookingPreselection } from "@/components/BookingWizard";
-import { PricingPreview } from "@/components/PricingPreview";
-import { PriceCalculator } from "@/components/PriceCalculator";
+import { ManifestoSection } from "@/components/ManifestoSection";
+import { ServicesShowcaseSection } from "@/components/ServicesShowcaseSection";
+import { PricingAndCalculatorSection } from "@/components/PricingAndCalculatorSection";
 import { EditorialCraftSection } from "@/components/EditorialCraftSection";
+import { BookingWizard, type BookingPreselection } from "@/components/BookingWizard";
 import { TrustSection } from "@/components/TrustSection";
 import { ContactsMapSection } from "@/components/ContactsMapSection";
 import { FaqSection } from "@/components/FaqSection";
+import { FinalCtaSection } from "@/components/FinalCtaSection";
 
 export function HomeClient() {
   const [preselection, setPreselection] = useState<BookingPreselection | null>(null);
@@ -31,17 +33,15 @@ export function HomeClient() {
   return (
     <>
       <HeroSection onQuickSlotPick={handleQuickSlotPick} onJumpToBooking={scrollToBooking} />
-      <div className="swiss-grid-light">
-        <BookingWizard preselection={preselection} />
-        <PricingPreview onSelectServiceForBooking={handleSelectServiceForBooking} />
-        <PriceCalculator onBookEstimated={handleSelectServiceForBooking} />
-      </div>
+      <ManifestoSection />
+      <ServicesShowcaseSection onSelectServiceForBooking={handleSelectServiceForBooking} />
+      <PricingAndCalculatorSection onSelectServiceForBooking={handleSelectServiceForBooking} />
       <EditorialCraftSection onSelectServiceForBooking={handleSelectServiceForBooking} />
-      <div className="swiss-grid-light">
-        <TrustSection />
-        <ContactsMapSection />
-        <FaqSection />
-      </div>
+      <BookingWizard preselection={preselection} />
+      <TrustSection />
+      <ContactsMapSection />
+      <FaqSection />
+      <FinalCtaSection onJumpToBooking={scrollToBooking} />
     </>
   );
 }
