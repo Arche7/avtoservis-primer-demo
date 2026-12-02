@@ -114,9 +114,13 @@ test.describe("Booking wizard, calculator, and secondary pages", () => {
     await expect(page.locator("#booking")).toContainText("Талон #ПР-");
   });
 
-  test("calculator updates estimate by car class and secondary routes load", async ({ page }) => {
+  test("calculator updates estimate by car class, studio switcher works, and secondary routes load", async ({ page }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto("/");
+
+    // Test studio angle switcher from GT7 / Porsche hero
+    await page.getByRole("tab", { name: "02 · Тормоза" }).click();
+    await expect(page.locator("section").first()).toContainText("Пост №3");
 
     const calc = page.locator("#calculator");
     await expect(calc).toContainText("2\u00a0400\u00a0₽");

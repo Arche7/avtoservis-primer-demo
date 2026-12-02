@@ -40,13 +40,13 @@ export function CookieBanner() {
           transition={{ type: "spring", bounce: 0, duration: 0.32 }}
           className="fixed bottom-20 left-3 right-3 z-40 mx-auto max-w-md md:bottom-5 md:left-auto md:right-5"
         >
-          <div className="liquid-glass-strong rounded-2xl p-3.5 shadow-xl">
+          <div className="liquid-glass-dark-strong rounded-2xl p-3.5 text-white shadow-2xl">
             <div className="flex items-start justify-between gap-3">
               <div>
-                <p className="text-xs font-bold text-slate-900 sm:text-sm">Cookie (демо)</p>
-                <p className="mt-0.5 text-xs leading-snug text-slate-600">
+                <p className="text-xs font-bold text-white sm:text-sm">Cookie (демо)</p>
+                <p className="mt-0.5 text-xs leading-snug text-slate-300">
                   Сохраняем только настройки в браузере.{" "}
-                  <Link href="/privacy/" className="font-medium text-[#0A66FF] underline underline-offset-2">
+                  <Link href="/privacy/" className="font-medium text-sky-400 underline underline-offset-2">
                     Политика ПДн
                   </Link>
                 </p>
@@ -56,14 +56,14 @@ export function CookieBanner() {
               <button
                 type="button"
                 onClick={() => choose("essential")}
-                className="btn-press min-h-[40px] flex-1 cursor-pointer rounded-xl border border-slate-900/15 bg-white px-3 text-xs font-semibold text-slate-800 hover:bg-slate-50"
+                className="btn-press min-h-[40px] flex-1 cursor-pointer rounded-xl border border-white/18 bg-white/10 px-3 text-xs font-semibold text-white hover:bg-white/15"
               >
                 Только необходимые
               </button>
               <button
                 type="button"
                 onClick={() => choose("all")}
-                className="btn-press min-h-[40px] flex-1 cursor-pointer rounded-xl bg-[#0A66FF] px-3 text-xs font-semibold text-white hover:bg-[#004ECC]"
+                className="btn-press min-h-[40px] flex-1 cursor-pointer rounded-xl bg-[#0A66FF] px-3 text-xs font-semibold text-white hover:bg-[#1E75FF]"
               >
                 Принять все
               </button>

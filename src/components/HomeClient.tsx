@@ -5,6 +5,7 @@ import { HeroSection } from "@/components/HeroSection";
 import { BookingWizard, type BookingPreselection } from "@/components/BookingWizard";
 import { PricingPreview } from "@/components/PricingPreview";
 import { PriceCalculator } from "@/components/PriceCalculator";
+import { EditorialCraftSection } from "@/components/EditorialCraftSection";
 import { TrustSection } from "@/components/TrustSection";
 import { ContactsMapSection } from "@/components/ContactsMapSection";
 import { FaqSection } from "@/components/FaqSection";
@@ -30,12 +31,17 @@ export function HomeClient() {
   return (
     <>
       <HeroSection onQuickSlotPick={handleQuickSlotPick} onJumpToBooking={scrollToBooking} />
-      <BookingWizard preselection={preselection} />
-      <PricingPreview onSelectServiceForBooking={handleSelectServiceForBooking} />
-      <PriceCalculator onBookEstimated={handleSelectServiceForBooking} />
-      <TrustSection />
-      <ContactsMapSection />
-      <FaqSection />
+      <div className="swiss-grid-light">
+        <BookingWizard preselection={preselection} />
+        <PricingPreview onSelectServiceForBooking={handleSelectServiceForBooking} />
+        <PriceCalculator onBookEstimated={handleSelectServiceForBooking} />
+      </div>
+      <EditorialCraftSection onSelectServiceForBooking={handleSelectServiceForBooking} />
+      <div className="swiss-grid-light">
+        <TrustSection />
+        <ContactsMapSection />
+        <FaqSection />
+      </div>
     </>
   );
 }
